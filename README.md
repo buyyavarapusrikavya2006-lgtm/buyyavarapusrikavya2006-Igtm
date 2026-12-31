@@ -76,3 +76,19 @@ A Python-based document question-answering system using Retrieval-Augmented Gene
 ## 🔥 Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=buyyavarapusrikavya2006-lgtm&theme=tokyonight&hide_border=true)
+## 🚀 Featured Projects
+
+### 1. Django Expense Tracker
+- Built using Python and Django.
+- Tracks daily expenses and income.
+- Includes categories, budgets and expense summaries.
+- Uses Django ORM and database relationships.
+
+### 2. RAG Document QA System
+- Built using Python.
+- Uses Retrieval-Augmented Generation (RAG).
+- Answers questions using information retrieved from documents.
+
+### 3. Personal Developer Portfolio
+- A personal space to showcase my skills, projects and learning journey.
+- Currently improving my GitHub profile and development portfolio.
