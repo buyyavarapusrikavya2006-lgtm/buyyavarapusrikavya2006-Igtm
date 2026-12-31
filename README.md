@@ -92,3 +92,21 @@ A Python-based document question-answering system using Retrieval-Augmented Gene
 ### 3. Personal Developer Portfolio
 - A personal space to showcase my skills, projects and learning journey.
 - Currently improving my GitHub profile and development portfolio.
+## 🤝 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/srikavya-buyyavarapu-0a30722b9" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://github.com/buyyavarapusrikavya2006-lgtm" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+---
+
+<p align="center">
+  ✨ Thanks for visiting my profile!
+  
+  *Learning every day, building step by step.*
+</p>
