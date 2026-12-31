@@ -67,3 +67,12 @@ A Python-based document question-answering system using Retrieval-Augmented Gene
   <br/>
   <b>Learning every day. Building step by step. 🚀</b>
 </p>
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=buyyavarapusrikavya2006-lgtm&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=buyyavarapusrikavya2006-lgtm&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=buyyavarapusrikavya2006-lgtm&theme=tokyonight&hide_border=true)
