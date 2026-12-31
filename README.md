@@ -110,3 +110,8 @@ A Python-based document question-answering system using Retrieval-Augmented Gene
   
   *Learning every day, building step by step.*
 </p>
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=buyyavarapusrikavya2006-lgtm&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+</p>
